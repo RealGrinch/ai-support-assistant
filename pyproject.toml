@@ -48,7 +48,7 @@ dev = [
 support-assistant = "support_assistant.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/TonyGrey13/ai-support-assistant"
+Homepage = "https://github.com/RealGrinch/ai-support-assistant"
 
 [tool.hatch.build.targets.wheel]
 packages = ["support_assistant"]

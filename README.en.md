@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/ai-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/ai-support-assistant/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/RealGrinch/ai-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/ai-support-assistant/actions/workflows/ci.yml)
 
 Demo project with sample data. I can adapt it to your workflow.
 
@@ -41,7 +41,7 @@ The sample knowledge base belongs to the fictional shop **Cedar Lane Goods** («
 Python 3.11 or newer. Answers need a reachable LLM; `.env.example` points at local Ollama by default.
 
 ```bash
-git clone https://github.com/TonyGrey13/ai-support-assistant.git
+git clone https://github.com/RealGrinch/ai-support-assistant.git
 cd ai-support-assistant
 python -m venv .venv
 # Linux / macOS
