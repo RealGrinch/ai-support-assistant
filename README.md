@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md)
 
-![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/ai-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/ai-support-assistant/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/RealGrinch/ai-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/ai-support-assistant/actions/workflows/ci.yml)
 
 Демонстрационный проект на тестовых данных. Адаптирую под ваши задачи.
 
@@ -41,7 +41,7 @@ flowchart LR
 Нужен Python 3.11 или новее. Для ответов нужен доступный LLM: в `.env.example` по умолчанию указан локальный Ollama.
 
 ```bash
-git clone https://github.com/TonyGrey13/ai-support-assistant.git
+git clone https://github.com/RealGrinch/ai-support-assistant.git
 cd ai-support-assistant
 python -m venv .venv
 # Linux / macOS
